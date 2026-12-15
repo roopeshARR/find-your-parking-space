@@ -177,7 +177,7 @@ The source code for the project is included in the `src/` folder.
 
 | 🧩 Component | 💵 Cost |
 |---|---|
-| ⚡ Arduino UNO | ₹800 |
+| ⚡ Arduino Mega | ₹800 |
 | 📡 Sensors | ₹500 |
 | 🔄 Servo Motor | ₹150 |
 | 📟 LCD Displays (2) | ₹600 |
