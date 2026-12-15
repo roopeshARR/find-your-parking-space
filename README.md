@@ -86,7 +86,7 @@ The system continuously monitors parking spaces using sensors and displays wheth
 
 # 🛠️ Hardware Used
 
-## ⚡ Arduino UNO
+## ⚡ Arduino Mega
 Main controller used to process sensor data and control outputs.
 
 ---
