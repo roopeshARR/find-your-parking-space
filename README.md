@@ -11,7 +11,7 @@ The **Find Your Parking Space System** is an Arduino-based smart parking managem
 The system continuously monitors parking spaces using sensors and displays whether slots are occupied or available. This helps reduce traffic congestion, saves time, and improves parking management efficiency.
 
 ✨ The project uses:
-- ⚡ Arduino UNO
+- ⚡ Arduino Mega
 - 📡 Sensors
 - 🔄 Servo Motor
 - 📟 LCD Displays
@@ -75,7 +75,7 @@ The system continuously monitors parking spaces using sensors and displays wheth
 - 🚗 Parking Sensors
 
 ## 🧠 Processing Section
-- ⚡ Arduino UNO
+- ⚡ Arduino Mega
 
 ## 📤 Output Section
 - 📟 LCD Displays
